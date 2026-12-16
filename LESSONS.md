@@ -13,5 +13,5 @@ What building this taught, especially surprises and mistakes. Lessons marked **(
 
 ## Tools
 
-- **(general) `toLowerCase()` can change a string's length.** The Turkish capital dotted I (İ) becomes two characters, so an index found in the lowercased text points to the wrong place in the original. page-check used this to find `</script>`, and with "TÜRKİYE" in the data it missed the page's script. Fixed here with a case-insensitive search; to be copied to workbench/tools/page-check.
+- **(general) `toLowerCase()` can change a string's length.** The Turkish capital dotted I (İ) becomes two characters, so an index found in the lowercased text points to the wrong place in the original. page-check used this to find `</script>`, and with "TÜRKİYE" in the data it missed the page's script. Fixed with a case-insensitive search, here and in workbench/tools/page-check (commit 7483432).
 - **page-check's `--fix-fingerprints` keeps other sources in `script-src`,** so a placeholder such as `'none'` stays and then fails the hash-only rule. Start a new page's policy without a placeholder.
