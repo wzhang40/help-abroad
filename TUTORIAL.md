@@ -95,7 +95,7 @@ Emergency numbers come first, for everyone. `emergency()` shows GOV.UK's lines, 
 
 ## 8. Starting
 
-**index.html lines 179-195: reading the data once the page has loaded**
+**index.html lines 179-196: reading the data once the page has loaded**
 
 ```js
 // ---- The page ----
@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 ```
 
-The data is at the end of the file so that refreshing it never moves the lines of the script, and the excerpts above stay right.
+The data is at the end of the file so that refreshing it never moves the lines of the script, and the excerpts above stay right. The page starts on a Chinese citizen in New Zealand: the China option is marked `selected` in the HTML, and the script sets the place box to `NZ` once the list is filled. To change the starting choice, change those two.
 
 ## 9. How to verify a line yourself
 

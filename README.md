@@ -1,6 +1,6 @@
 # Help Abroad 海外求助
 
-Choose your citizenship (United States or China) and where you are now. The page shows the emergency numbers there, and your country's embassy and consulates there, copied from official government sources, each with a link to its source and the date it was copied. One HTML file that works offline.
+Choose your citizenship (United States or China) and where you are now; the page starts on China and New Zealand. The page shows the emergency numbers there, and your country's embassy and consulates there, copied from official government sources, each with a link to its source and the date it was copied. One HTML file that works offline.
 
 Live: https://wzhang40.github.io/help-abroad/ (or download `index.html` and open it in a browser).
 

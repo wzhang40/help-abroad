@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LTZ+GmIonWjpqN6pnoqkhCj3ZWJ386ZTt1g+S7MGDn0='; style-src 'sha256-842KcBi3xLGmx7s5L9eu4PillilgW2ZjeDTM/mQQe7w='; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uFaIXanHy8LYR589l0zs9CkMxnJkvIiI5FJOtsb/iPM='; style-src 'sha256-842KcBi3xLGmx7s5L9eu4PillilgW2ZjeDTM/mQQe7w='; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <title>Help Abroad: emergency numbers and your embassy</title>
@@ -33,7 +33,7 @@ a { overflow-wrap: anywhere; }
 <select id="home">
 <option value="">Choose... 请选择</option>
 <option value="us">United States 美国</option>
-<option value="cn">China 中国</option>
+<option value="cn" selected>China 中国</option>
 </select>
 <label for="here">Where you are now <span lang="zh">所在国家或地区</span></label>
 <select id="here"><option value="">Choose... 请选择</option></select>
@@ -186,6 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
     o.value = code;
     hereBox.append(o);
   }
+  hereBox.value = "NZ";  // the starting choice; homeBox starts on China (its option is marked selected)
   document.getElementById("checked").textContent =
     "emergency numbers " + DATA.checked.uk + ", US " + DATA.checked.us + ", China " + DATA.checked.cn;
   homeBox.addEventListener("change", show);

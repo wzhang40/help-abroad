@@ -84,11 +84,18 @@ for (const engine of ENGINES) {
     });
     after(() => browser?.close());
 
-    test("lists every place, sorted by English name, with nothing chosen at first", async () => {
+    test("lists every place, and starts on a Chinese citizen in New Zealand", async () => {
       const t = await openPage(browser);
       const options = await t.page.$$eval("#here option", (os) => os.map((o) => o.value));
       assert.equal(options[0], "");
       assert.equal(options.length - 1, Object.keys(DATA.places).length);
+      assert.equal(await t.page.inputValue("#home"), "cn");
+      assert.equal(await t.page.inputValue("#here"), "NZ");
+      const text = await t.page.locator("#result").innerText();
+      for (const want of ["Emergency numbers in New Zealand", "Telephone: 111", "驻新西兰大使馆", "驻奥克兰总领事馆", "+86-10-12308"]) {
+        assert.ok(text.includes(want), want);
+      }
+      await t.page.selectOption("#here", "");
       assert.equal(await t.page.locator("#result").innerText(), "");
       await finish(t);
     });
