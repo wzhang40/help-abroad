@@ -1,0 +1,110 @@
+{
+ "about": "Lines typed by hand from the official pages on 16 December 2026, without the project's own parsing code: the GOV.UK lines and the Chinese embassy in the US were read through a separate web reader; the US State Department lines and the other Chinese lines were read in the raw downloaded source before the parser was written. Each must appear in the data. A failure means the parsing broke or the official page changed: look at the official page before changing a line here.",
+ "checks": [
+  {
+   "part": "emergency",
+   "place": "FR",
+   "text": "Police: 17"
+  },
+  {
+   "part": "emergency",
+   "place": "FR",
+   "text": "Ambulance: 15"
+  },
+  {
+   "part": "emergency",
+   "place": "FR",
+   "text": "Fire: 18"
+  },
+  {
+   "part": "emergency",
+   "place": "FR",
+   "text": "Telephone 112 (ambulance, fire, police)"
+  },
+  {
+   "part": "emergency",
+   "place": "JP",
+   "text": "Ambulance: 119"
+  },
+  {
+   "part": "emergency",
+   "place": "JP",
+   "text": "Police: 110"
+  },
+  {
+   "part": "emergency",
+   "place": "TH",
+   "text": "Tourist police: 1155"
+  },
+  {
+   "part": "emergency",
+   "place": "TH",
+   "text": "Ambulance: 1669"
+  },
+  {
+   "part": "emergency",
+   "place": "TO",
+   "text": "Police: 922"
+  },
+  {
+   "part": "us",
+   "place": "FR",
+   "text": "2 Avenue Gabriel"
+  },
+  {
+   "part": "us",
+   "place": "FR",
+   "text": "+(33)(1) 43-12-22-22"
+  },
+  {
+   "part": "us",
+   "place": "CN",
+   "text": "No. 55 An Jia Lou Road"
+  },
+  {
+   "part": "us",
+   "place": "DE",
+   "text": "Clayallee 170"
+  },
+  {
+   "part": "us",
+   "place": "MX",
+   "text": "+52-55-2579-2000"
+  },
+  {
+   "part": "us-dial",
+   "place": "FR",
+   "text": "Dial 15 to connect to emergency medical services or dial 112 to reach an operator."
+  },
+  {
+   "part": "cn",
+   "place": "FR",
+   "mission": "驻法兰西共和国大使馆",
+   "text": "领保求助电话：153758840"
+  },
+  {
+   "part": "cn",
+   "place": "FR",
+   "mission": "驻法兰西共和国大使馆",
+   "text": "20, Rue Monsieur, 75007 Paris"
+  },
+  {
+   "part": "cn",
+   "place": "FR",
+   "mission": "驻里昂总领事馆（法国）",
+   "text": "785620931"
+  },
+  {
+   "part": "cn",
+   "place": "US",
+   "mission": "驻美利坚合众国大使馆",
+   "text": "001-202-4952000"
+  },
+  {
+   "part": "cn",
+   "place": "US",
+   "mission": "驻纽约总领事馆（美国）",
+   "text": "520 12TH AVENUE, NEW YORK NY 10036"
+  }
+ ]
+}

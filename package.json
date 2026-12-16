@@ -1,0 +1,14 @@
+{
+  "name": "help-abroad",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Emergency numbers where you are, and your embassy and consulates there (US and Chinese citizens), from official sources, in one self-contained HTML file.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/page.test.mjs",
+    "test:browser": "node --test --test-timeout=300000 tests/browser.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
